@@ -14,6 +14,7 @@
 |---|---|---|
 | 🌐 **Сайт** | shikardos.net — мануал, движок, ORBITAL, Лира | [Открыть →](https://shikardos.net/) |
 | 🎵 **SHIKARDOS AUDIO** | Бесплатный Hi-Fi плеер · bit-perfect USB-ЦАП · параметрический EQ · 164 FLAC-станции | [Открыть →](https://github.com/SHIKARDOS/shikardos-audio) · [Релизы →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
+| 🔐 **Bi KON** | Мессенджер со сквозным шифрованием внутри плеера · без номера телефона · X25519 + AES-256-GCM · открытый код | [Открыть →](https://github.com/SHIKARDOS/kon) |
 | 📻 **Радио и ТВ** | 1000 радиостанций + 1000 телеканалов (без 18+) | [Открыть →](https://github.com/SHIKARDOS/shikardos-radio-tv) |
 | 🎛️ **ORBITAL** | Радиальная модель управления параметрами звука и изображения | [Открыть →](https://github.com/SHIKARDOS/shikardos-orbital) |
 | 🧠 **ELIAR Brain Kit** | 54 модуля-«органа» — память, характер, правила, чувства | [Открыть →](https://github.com/SHIKARDOS/eliar-brain-kit) |
