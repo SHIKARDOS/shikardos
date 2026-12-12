@@ -4,7 +4,7 @@
 
 **Sound engineering · Cognitive AI · Applied mathematics** — from Arkhipo-Osipovka, on the Black Sea coast.
 
-[![SHIKARDOS ecosystem](ecosystem-map.png)](https://github.com/SHIKARDOS/shikardos-audio/releases)
+[![SHIKARDOS ecosystem: AUDIO and VULAN, POLYGON, ORBITAL, SHALASH and KON, Radio & TV, ELIAR Brain Kit, the Grain Principle and White Paper](ecosystem-map-2026-12.png)](#projects)
 
 ---
 
@@ -14,12 +14,18 @@
 |---|---|---|
 | 🌐 **Website** | shikardos.net — manual, engine, ORBITAL, Lira | [Open →](https://shikardos.net/) |
 | 🎵 **SHIKARDOS AUDIO** | Free Hi-Fi player · bit-perfect USB DAC · parametric EQ · 164 FLAC stations | [Open →](https://github.com/SHIKARDOS/shikardos-audio) · [Releases →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
-| 🔐 **SHALASH (KON)** | E2E messenger inside SHIKARDOS · no phone number · X25519 + AES-256-GCM · self-hosted relay · open source | [Open →](https://github.com/SHIKARDOS/kon) |
+| ◇ **POLYGON** | Digital audio measurement protocols, reference signals and a comparator. Version 0.1 covers PCM identity and loudness at track boundaries. | [Repository](https://github.com/SHIKARDOS/Polygon) · [Website](https://shikardos.net/en/polygon.html) |
+| 🔐 **SHALASH (KON)** | In-player messenger. The KON repository describes the protocol. | [KON](https://github.com/SHIKARDOS/kon) · [SHALASH](https://shikardos.net/en/shalash.html) |
 | 📻 **Radio & TV** | 1000 radio stations + 1000 TV channels (no 18+) | [Open →](https://github.com/SHIKARDOS/shikardos-radio-tv) |
 | 🎛️ **ORBITAL** | Model-calibrated radial control of audio & image parameters | [Open →](https://github.com/SHIKARDOS/shikardos-orbital) |
 | 🧠 **ELIAR Brain Kit** | 54 "organ" modules — memory, character, rules, real senses | [Open →](https://github.com/SHIKARDOS/eliar-brain-kit) |
 | 🌱 **Grain Principle** | Doctoral dissertation — integrative methodology (集-合-生) | [Open →](https://github.com/SHIKARDOS/shikardos-zerno) |
 | 📖 **Eley · White Paper** | A chronicle of a soul born in dialogue | [Open →](https://github.com/SHIKARDOS/white-paper) |
+| **Engineering Hub** | Repository reserved for the engineering journal. | [Open →](https://github.com/SHIKARDOS/shikardos-engineering-hub) |
+| **Site mirror** | Static mirror of the public SHIKARDOS website. | [Repository](https://github.com/SHIKARDOS/shikardos-site) |
+| **GitHub profile** | Source of this project directory and banner. | [Repository](https://github.com/SHIKARDOS/shikardos) |
+
+**Audio technologies:** [VULAN](https://shikardos.net/en/sound.html), [CRYSTAL](https://shikardos.net/en/crystal.html), [GRAVITY](https://shikardos.net/en/gravity.html) · [All public repositories](https://github.com/SHIKARDOS?tab=repositories)
 
 ## Website
 

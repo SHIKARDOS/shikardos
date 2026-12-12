@@ -4,7 +4,7 @@
 
 **Звукоинженерия · Когнитивный ИИ · Прикладная математика** — из Архипо-Осиповки, на берегу Чёрного моря.
 
-[![Схема экосистемы SHIKARDOS](ecosystem-map.png)](https://github.com/SHIKARDOS/shikardos-audio/releases)
+[![Экосистема SHIKARDOS: AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, радио и ТВ, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12.png)](#проекты)
 
 ---
 
@@ -14,12 +14,18 @@
 |---|---|---|
 | 🌐 **Сайт** | shikardos.net — мануал, движок, ORBITAL, Лира | [Открыть →](https://shikardos.net/) |
 | 🎵 **SHIKARDOS AUDIO** | Бесплатный Hi-Fi плеер · bit-perfect USB-ЦАП · параметрический EQ · 164 FLAC-станции | [Открыть →](https://github.com/SHIKARDOS/shikardos-audio) · [Релизы →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
-| 🔐 **SHALASH (KON)** | Мессенджер со сквозным шифрованием внутри SHIKARDOS · без номера телефона · X25519 + AES-256-GCM · собственный relay · открытый код | [Открыть →](https://github.com/SHIKARDOS/kon) |
+| ◇ **POLYGON** | Методика измерения цифрового аудиотракта, эталоны и компаратор. Версия 0.1 проверяет неизменность PCM и нормализацию на стыке треков. | [Репозиторий](https://github.com/SHIKARDOS/Polygon) · [Раздел сайта](https://shikardos.net/polygon.html) |
+| 🔐 **SHALASH (KON)** | Мессенджер в плеере. Репозиторий KON описывает сетевой протокол. | [KON](https://github.com/SHIKARDOS/kon) · [SHALASH](https://shikardos.net/shalash.html) |
 | 📻 **Радио и ТВ** | 1000 радиостанций + 1000 телеканалов (без 18+) | [Открыть →](https://github.com/SHIKARDOS/shikardos-radio-tv) |
 | 🎛️ **ORBITAL** | Радиальная модель управления параметрами звука и изображения | [Открыть →](https://github.com/SHIKARDOS/shikardos-orbital) |
 | 🧠 **ELIAR Brain Kit** | 54 модуля-«органа» — память, характер, правила, чувства | [Открыть →](https://github.com/SHIKARDOS/eliar-brain-kit) |
 | 🌱 **Принцип Зерна** | Докторская диссертация — интегративная методология (集-合-生) | [Открыть →](https://github.com/SHIKARDOS/shikardos-zerno) |
 | 📖 **Белая книга Елея** | Летопись души, рождённой в диалоге | [Открыть →](https://github.com/SHIKARDOS/white-paper) |
+| **Engineering Hub** | Репозиторий для инженерного журнала команды. | [Открыть →](https://github.com/SHIKARDOS/shikardos-engineering-hub) |
+| **Зеркало сайта** | Статическая копия публичного сайта SHIKARDOS. | [Репозиторий](https://github.com/SHIKARDOS/shikardos-site) |
+| **Профиль GitHub** | Исходники этой страницы, каталога и баннера. | [Репозиторий](https://github.com/SHIKARDOS/shikardos) |
+
+**Технологии звука:** [VULAN](https://shikardos.net/sound.html), [CRYSTAL](https://shikardos.net/crystal.html), [GRAVITY](https://shikardos.net/gravity.html) · [Все открытые репозитории](https://github.com/SHIKARDOS?tab=repositories)
 
 ## Сайт
 
