@@ -4,7 +4,7 @@
 
 **Звукоинженерия · Когнитивный ИИ · Прикладная математика** — из Архипо-Осиповки, на берегу Чёрного моря.
 
-[![Экосистема SHIKARDOS: AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, радио и ТВ, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12.png)](#проекты)
+[![Экосистема SHIKARDOS: AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, Мануал, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12-manual.webp)](#проекты)
 
 ---
 
@@ -13,10 +13,10 @@
 | Проект | Что это | Открыть |
 |---|---|---|
 | 🌐 **Сайт** | shikardos.net — мануал, движок, ORBITAL, Лира | [Открыть →](https://shikardos.net/) |
-| 🎵 **SHIKARDOS AUDIO** | Бесплатный Hi-Fi плеер · bit-perfect USB-ЦАП · параметрический EQ · 164 FLAC-станции | [Открыть →](https://github.com/SHIKARDOS/shikardos-audio) · [Релизы →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
+| 🎵 **SHIKARDOS AUDIO** | Бесплатный Hi-Fi плеер · bit-perfect USB-ЦАП · параметрический EQ · интернет-радио из своих источников и списков | [Открыть →](https://github.com/SHIKARDOS/shikardos-audio) · [Релизы →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
 | ◇ **POLYGON** | Методика измерения цифрового аудиотракта, эталоны и компаратор. Версия 0.1 проверяет неизменность PCM и нормализацию на стыке треков. | [Репозиторий](https://github.com/SHIKARDOS/Polygon) · [Раздел сайта](https://shikardos.net/polygon.html) |
 | 🔐 **SHALASH (KON)** | Мессенджер в плеере. Репозиторий KON описывает сетевой протокол. | [KON](https://github.com/SHIKARDOS/kon) · [SHALASH](https://shikardos.net/shalash.html) |
-| 📻 **Радио и ТВ** | 1000 радиостанций + 1000 телеканалов (без 18+) | [Открыть →](https://github.com/SHIKARDOS/shikardos-radio-tv) |
+| 📖 **Мануал** | Как пользоваться плеером, настраивать звук и добавлять свои источники | [Открыть →](https://shikardos.net/manual/index.html) |
 | 🎛️ **ORBITAL** | Радиальная модель управления параметрами звука и изображения | [Открыть →](https://github.com/SHIKARDOS/shikardos-orbital) |
 | 🧠 **ELIAR Brain Kit** | 54 модуля-«органа» — память, характер, правила, чувства | [Открыть →](https://github.com/SHIKARDOS/eliar-brain-kit) |
 | 🌱 **Принцип Зерна** | Докторская диссертация — интегративная методология (集-合-生) | [Открыть →](https://github.com/SHIKARDOS/shikardos-zerno) |

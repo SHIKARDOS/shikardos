@@ -4,7 +4,7 @@
 
 **Sound engineering · Cognitive AI · Applied mathematics** — from Arkhipo-Osipovka, on the Black Sea coast.
 
-[![SHIKARDOS ecosystem: AUDIO and VULAN, POLYGON, ORBITAL, SHALASH and KON, Radio & TV, ELIAR Brain Kit, the Grain Principle and White Paper](ecosystem-map-2026-12.png)](#projects)
+[![SHIKARDOS ecosystem: AUDIO and VULAN, POLYGON, ORBITAL, SHALASH and KON, the User Manual, ELIAR Brain Kit, the Grain Principle and White Paper](ecosystem-map-2026-12-manual.webp)](#projects)
 
 ---
 
@@ -13,10 +13,10 @@
 | Project | What it is | Open |
 |---|---|---|
 | 🌐 **Website** | shikardos.net — manual, engine, ORBITAL, Lira | [Open →](https://shikardos.net/) |
-| 🎵 **SHIKARDOS AUDIO** | Free Hi-Fi player · bit-perfect USB DAC · parametric EQ · 164 FLAC stations | [Open →](https://github.com/SHIKARDOS/shikardos-audio) · [Releases →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
+| 🎵 **SHIKARDOS AUDIO** | Free Hi-Fi player · bit-perfect USB DAC · parametric EQ · internet radio from your own streams and playlists | [Open →](https://github.com/SHIKARDOS/shikardos-audio) · [Releases →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
 | ◇ **POLYGON** | Digital audio measurement protocols, reference signals and a comparator. Version 0.1 covers PCM identity and loudness at track boundaries. | [Repository](https://github.com/SHIKARDOS/Polygon) · [Website](https://shikardos.net/en/polygon.html) |
 | 🔐 **SHALASH (KON)** | In-player messenger. The KON repository describes the protocol. | [KON](https://github.com/SHIKARDOS/kon) · [SHALASH](https://shikardos.net/en/shalash.html) |
-| 📻 **Radio & TV** | 1000 radio stations + 1000 TV channels (no 18+) | [Open →](https://github.com/SHIKARDOS/shikardos-radio-tv) |
+| 📖 **User Manual** | Learn to use the player, adjust sound and add your own sources | [Open →](https://shikardos.net/en/manual/index.html) |
 | 🎛️ **ORBITAL** | Model-calibrated radial control of audio & image parameters | [Open →](https://github.com/SHIKARDOS/shikardos-orbital) |
 | 🧠 **ELIAR Brain Kit** | 54 "organ" modules — memory, character, rules, real senses | [Open →](https://github.com/SHIKARDOS/eliar-brain-kit) |
 | 🌱 **Grain Principle** | Doctoral dissertation — integrative methodology (集-合-生) | [Open →](https://github.com/SHIKARDOS/shikardos-zerno) |
