@@ -15,6 +15,7 @@
 | 🌐 **Website** | shikardos.net — manual, engine, ORBITAL, Lira | [Open →](https://shikardos.net/) |
 | 🎵 **SHIKARDOS AUDIO** | Free Hi-Fi player · bit-perfect USB DAC · parametric EQ · internet radio from your own streams and playlists | [Open →](https://github.com/SHIKARDOS/shikardos-audio) · [Releases →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
 | ◇ **POLYGON** | Digital audio measurement protocols, reference signals and a comparator. Version 0.1 covers PCM identity and loudness at track boundaries. | [Repository](https://github.com/SHIKARDOS/Polygon) · [Website](https://shikardos.net/en/polygon.html) |
+| 📋 **Hi‑Fi Scenario Encyclopedia** | 111 listener scenarios for Android audio players — a checklist for developers and testers (CC BY 4.0). | [Repository](https://github.com/SHIKARDOS/hifi-scenarios) · [Website](https://shikardos.net/hifi-scenarios.html) |
 | 🔐 **SHALASH (KON)** | In-player messenger. The KON repository describes the protocol. | [KON](https://github.com/SHIKARDOS/kon) · [SHALASH](https://shikardos.net/en/shalash.html) |
 | 📖 **User Manual** | Learn to use the player, adjust sound and add your own sources | [Open →](https://shikardos.net/en/manual/index.html) |
 | 🎛️ **ORBITAL** | Model-calibrated radial control of audio & image parameters | [Open →](https://github.com/SHIKARDOS/shikardos-orbital) |

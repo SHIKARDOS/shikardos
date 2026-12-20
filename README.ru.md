@@ -15,6 +15,7 @@
 | 🌐 **Сайт** | shikardos.net — мануал, движок, ORBITAL, Лира | [Открыть →](https://shikardos.net/) |
 | 🎵 **SHIKARDOS AUDIO** | Бесплатный Hi-Fi плеер · bit-perfect USB-ЦАП · параметрический EQ · интернет-радио из своих источников и списков | [Открыть →](https://github.com/SHIKARDOS/shikardos-audio) · [Релизы →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
 | ◇ **POLYGON** | Методика измерения цифрового аудиотракта, эталоны и компаратор. Версия 0.1 проверяет неизменность PCM и нормализацию на стыке треков. | [Репозиторий](https://github.com/SHIKARDOS/Polygon) · [Раздел сайта](https://shikardos.net/polygon.html) |
+| 📋 **Энциклопедия сценариев Hi‑Fi** | 111 сценариев слушателя для аудиоплееров Android — открытый чек-лист для разработчиков и тестировщиков (CC BY 4.0). | [Репозиторий](https://github.com/SHIKARDOS/hifi-scenarios) · [Сайт](https://shikardos.net/hifi-scenarios.html) |
 | 🔐 **SHALASH (KON)** | Мессенджер в плеере. Репозиторий KON описывает сетевой протокол. | [KON](https://github.com/SHIKARDOS/kon) · [SHALASH](https://shikardos.net/shalash.html) |
 | 📖 **Мануал** | Как пользоваться плеером, настраивать звук и добавлять свои источники | [Открыть →](https://shikardos.net/manual/index.html) |
 | 🎛️ **ORBITAL** | Радиальная модель управления параметрами звука и изображения | [Открыть →](https://github.com/SHIKARDOS/shikardos-orbital) |
