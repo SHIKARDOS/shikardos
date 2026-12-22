@@ -6,6 +6,8 @@
 
 **Новый Android-плеер:** [Hi-Fi Shikardos — официальные релизы и загрузка](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest) · [Полное руководство со скриншотами](https://shikardos.net/hifi-manual.html).
 
+<p align="center"><a href="https://shikardos.net/hifi-manual.html"><img src="hifi-main-day.webp" width="380" alt="Hi-Fi Shikardos — главный экран с треком «Код без ошибок» и обложкой «Орех и алюминий»"></a></p>
+
 [![Hi-Fi Shikardos и экосистема SHIKARDOS: SHIKARDOS AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, Мануал, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12-hifi.webp)](#проекты)
 
 ---
