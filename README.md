@@ -1,4 +1,4 @@
-[![Hi-Fi Shikardos — Android player](banner-hifi-20261222.png)](https://shikardos.net/en/index.html)
+[![Hi-Fi Shikardos — Android player](banner-hifi-20261222-v2.png)](https://shikardos.net/en/index.html)
 
 **🌐 Language:** [English](README.md) · [Русский](README.ru.md)
 
