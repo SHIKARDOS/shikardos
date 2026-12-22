@@ -4,7 +4,7 @@
 
 **Sound engineering · Cognitive AI · Applied mathematics** — from Arkhipo-Osipovka, on the Black Sea coast.
 
-**New Android player:** [Hi-Fi Shikardos — official releases and downloads](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest).
+**New Android player:** [Hi-Fi Shikardos — official releases and downloads](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest) · [Full manual with screenshots](https://shikardos.net/hifi-manual.html).
 
 [![Hi-Fi Shikardos and the SHIKARDOS ecosystem: SHIKARDOS AUDIO and VULAN, POLYGON, ORBITAL, SHALASH and KON, the User Manual, ELIAR Brain Kit, Grain Principle and White Paper](ecosystem-map-2026-12-hifi.webp)](#projects)
 

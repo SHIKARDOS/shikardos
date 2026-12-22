@@ -4,7 +4,7 @@
 
 **Звукоинженерия · Когнитивный ИИ · Прикладная математика** — из Архипо-Осиповки, на берегу Чёрного моря.
 
-**Новый Android-плеер:** [Hi-Fi Shikardos — официальные релизы и загрузка](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest).
+**Новый Android-плеер:** [Hi-Fi Shikardos — официальные релизы и загрузка](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest) · [Полное руководство со скриншотами](https://shikardos.net/hifi-manual.html).
 
 [![Hi-Fi Shikardos и экосистема SHIKARDOS: SHIKARDOS AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, Мануал, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12-hifi.webp)](#проекты)
 
