@@ -4,6 +4,8 @@
 
 **Звукоинженерия · Когнитивный ИИ · Прикладная математика** — из Архипо-Осиповки, на берегу Чёрного моря.
 
+**Новый Android-плеер:** [SHIKARDOS Hi‑Fi — официальные релизы и загрузка](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest).
+
 [![Экосистема SHIKARDOS: AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, Мануал, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12-manual.webp)](#проекты)
 
 ---
@@ -12,6 +14,7 @@
 
 | Проект | Что это | Открыть |
 |---|---|---|
+| 🎧 **SHIKARDOS Hi‑Fi** | Отдельный Android-плеер для локальной музыки · дизайн «Фарфор» и «Чёрный жемчуг» · бессрочная лицензия на один телефон, 14 дней бесплатно | [Репозиторий](https://github.com/SHIKARDOS/shikardos-hifi) · [Релизы](https://github.com/SHIKARDOS/shikardos-hifi/releases) · [Сайт](https://shikardos.net/) |
 | 🌐 **Сайт** | shikardos.net — мануал, движок, ORBITAL, Лира | [Открыть →](https://shikardos.net/) |
 | 🎵 **SHIKARDOS AUDIO** | Бесплатный Hi-Fi плеер · bit-perfect USB-ЦАП · параметрический EQ · интернет-радио из своих источников и списков | [Открыть →](https://github.com/SHIKARDOS/shikardos-audio) · [Релизы →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
 | ◇ **POLYGON** | Методика измерения цифрового аудиотракта, эталоны и компаратор. Версия 0.1 проверяет неизменность PCM и нормализацию на стыке треков. | [Репозиторий](https://github.com/SHIKARDOS/Polygon) · [Раздел сайта](https://shikardos.net/polygon.html) |

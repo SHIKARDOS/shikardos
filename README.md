@@ -4,6 +4,8 @@
 
 **Sound engineering · Cognitive AI · Applied mathematics** — from Arkhipo-Osipovka, on the Black Sea coast.
 
+**New Android player:** [SHIKARDOS Hi‑Fi — official releases and downloads](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest).
+
 [![SHIKARDOS ecosystem: AUDIO and VULAN, POLYGON, ORBITAL, SHALASH and KON, the User Manual, ELIAR Brain Kit, the Grain Principle and White Paper](ecosystem-map-2026-12-manual.webp)](#projects)
 
 ---
@@ -12,6 +14,7 @@
 
 | Project | What it is | Open |
 |---|---|---|
+| 🎧 **SHIKARDOS Hi‑Fi** | Separate Android player for local music · Porcelain and Black Pearl designs · lifetime license for one phone, 14-day free trial | [Repository](https://github.com/SHIKARDOS/shikardos-hifi) · [Releases](https://github.com/SHIKARDOS/shikardos-hifi/releases) · [Website](https://shikardos.net/) |
 | 🌐 **Website** | shikardos.net — manual, engine, ORBITAL, Lira | [Open →](https://shikardos.net/) |
 | 🎵 **SHIKARDOS AUDIO** | Free Hi-Fi player · bit-perfect USB DAC · parametric EQ · internet radio from your own streams and playlists | [Open →](https://github.com/SHIKARDOS/shikardos-audio) · [Releases →](https://github.com/SHIKARDOS/shikardos-audio/releases) |
 | ◇ **POLYGON** | Digital audio measurement protocols, reference signals and a comparator. Version 0.1 covers PCM identity and loudness at track boundaries. | [Repository](https://github.com/SHIKARDOS/Polygon) · [Website](https://shikardos.net/en/polygon.html) |
