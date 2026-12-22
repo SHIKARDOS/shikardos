@@ -1,4 +1,4 @@
-[![SHIKARDOS](banner.png)](https://shikardos.net/)
+[![Hi-Fi Shikardos — Android-плеер](banner-hifi-20261222.png)](https://shikardos.net/)
 
 **🌐 Язык:** [English](README.md) · [Русский](README.ru.md)
 
@@ -6,7 +6,7 @@
 
 **Новый Android-плеер:** [Hi-Fi Shikardos — официальные релизы и загрузка](https://github.com/SHIKARDOS/shikardos-hifi/releases/latest).
 
-[![Экосистема SHIKARDOS: AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, Мануал, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12-manual.webp)](#проекты)
+[![Hi-Fi Shikardos и экосистема SHIKARDOS: SHIKARDOS AUDIO и VULAN, POLYGON, ORBITAL, SHALASH и KON, Мануал, ELIAR Brain Kit, Принцип Зерна и Белая книга](ecosystem-map-2026-12-hifi.webp)](#проекты)
 
 ---
 
